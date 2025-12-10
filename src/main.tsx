@@ -1,0 +1,20 @@
+import "./index.css";
+import React from "react";
+import ReactDOM from "react-dom/client";
+import { BrowserRouter } from "react-router-dom";
+import App from "./App";
+
+import { RegistrationFormProvider } from "./context/RegistrationFormContext";
+import { BookingProvider } from "./context/BookingContext";
+
+ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
+  <React.StrictMode>
+    <BrowserRouter>
+      <RegistrationFormProvider>
+        <BookingProvider>
+          <App />
+        </BookingProvider>
+      </RegistrationFormProvider>
+    </BrowserRouter>
+  </React.StrictMode>
+);
